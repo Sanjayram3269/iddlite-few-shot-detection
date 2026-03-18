@@ -1,0 +1,5 @@
+venv/
+runs/
+*.pkl
+*.pt
+__pycache__/
